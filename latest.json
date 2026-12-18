@@ -1,0 +1,9 @@
+{
+  "version": "0.36.0",
+  "date": "2026-12-17",
+  "notes": [
+    "Xref lớn chỉ để hiển thị: mở, MOVE, UNDO nhanh hơn",
+    "Sửa lỗi bắt điểm và chọn nét trên xref"
+  ],
+  "url": "https://github.com/tothaihoa-source/cadmini/releases/latest"
+}
