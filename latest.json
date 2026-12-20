@@ -1,12 +1,12 @@
 {
-  "version": "0.37.0",
-  "date": "2026-12-18",
+  "version": "0.38.0",
+  "date": "2026-12-20",
   "notes": [
-    "Lệnh TYLE: cỡ chữ, tem, kích thước theo tỷ lệ 1/500–1/10000",
-    "Nút giao: chỉ giới vát góc, dải phân cách lùi cho người đi bộ",
-    "KIEMTRAQH gộp cảnh báo gọn hơn",
-    "Mở DGN đúng font, lập hồ sơ GPMB từ DGN",
-    "TRIM polyline tự cắt, Ctrl+Tab chuyển bản vẽ"
+    "Sửa lỗi tự động lưu với bản vẽ có block nạp chậm",
+    "Tem đất: mẫu chia lô, khoảng lùi, tròn, elip, địa chính; TEMMAU tự thiết kế, TEMDOI đổi mẫu",
+    "KHHT: ký hiệu hạ tầng (cột điện, đèn, trụ cứu hỏa, van, trạm bơm...)",
+    "Thêm loại tuyến hạ tầng và 10 mẫu mặt cắt đường",
+    "Sửa hàng loạt nhanh hơn trên bản vẽ nặng; BTD không mất nhãn khi Esc"
   ],
   "url": "https://github.com/tothaihoa-source/cadmini/releases/latest"
 }
