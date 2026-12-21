@@ -1,12 +1,12 @@
 {
-  "version": "0.38.0",
-  "date": "2026-12-20",
+  "version": "0.39.0",
+  "date": "2026-12-21",
   "notes": [
-    "Sửa lỗi tự động lưu với bản vẽ có block nạp chậm",
-    "Tem đất: mẫu chia lô, khoảng lùi, tròn, elip, địa chính; TEMMAU tự thiết kế, TEMDOI đổi mẫu",
-    "KHHT: ký hiệu hạ tầng (cột điện, đèn, trụ cứu hỏa, van, trạm bơm...)",
-    "Thêm loại tuyến hạ tầng và 10 mẫu mặt cắt đường",
-    "Sửa hàng loạt nhanh hơn trên bản vẽ nặng; BTD không mất nhãn khi Esc"
+    "Nút Claude cạnh Chia sẻ: kết nối Claude Desktop một lần bấm, ra lệnh trong Claude để vẽ và sửa trên CadMini",
+    "Claude tự hiện và chụp kết quả sau mỗi lần sửa, tô sáng và ghi chú chỗ đang nói trên bản vẽ",
+    "Lưu DWG / tự lưu nhanh khoảng 3 lần; MOVE/ROTATE hàng loạt nhanh khoảng 2 lần; dựng hình nhanh hơn",
+    "Chọn đối tượng, bắt điểm nhanh hơn trên bản vẽ lớn",
+    "Ổn định hơn: lưu nền, giữ bản tự lưu khi lưu lỗi, sửa lỗi bộ nhớ trên Windows"
   ],
   "url": "https://github.com/tothaihoa-source/cadmini/releases/latest"
 }
