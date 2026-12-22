@@ -1,12 +1,11 @@
 {
-  "version": "0.39.0",
-  "date": "2026-12-21",
+  "version": "0.40.0",
+  "date": "2026-12-22",
   "notes": [
-    "Nút Claude cạnh Chia sẻ: kết nối Claude Desktop một lần bấm, ra lệnh trong Claude để vẽ và sửa trên CadMini",
-    "Claude tự hiện và chụp kết quả sau mỗi lần sửa, tô sáng và ghi chú chỗ đang nói trên bản vẽ",
-    "Lưu DWG / tự lưu nhanh khoảng 3 lần; MOVE/ROTATE hàng loạt nhanh khoảng 2 lần; dựng hình nhanh hơn",
-    "Chọn đối tượng, bắt điểm nhanh hơn trên bản vẽ lớn",
-    "Ổn định hơn: lưu nền, giữ bản tự lưu khi lưu lỗi, sửa lỗi bộ nhớ trên Windows"
+    "Lưu an toàn khi nhiều máy cùng mở một thư mục mạng (tệp khóa, kiểm tra bản tạm và .bak)",
+    "Tệp bị chương trình khác đổi sau khi mở: hỏi Ghi đè / Lưu tên khác / Hủy",
+    "Xref lớn tốn ít bộ nhớ hơn, lưu DXF nhanh hơn",
+    "Kiểm tra kết nối Claude tự chạy thử và đọc nhật ký để chỉ ra lỗi"
   ],
   "url": "https://github.com/tothaihoa-source/cadmini/releases/latest"
 }
